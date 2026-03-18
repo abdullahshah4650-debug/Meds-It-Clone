@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+}
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+}
+.banner .content .title {
+    font-family: 'Hallowed Grounds';
+    font-size: 9em;
+}
+.banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url(./images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    mask-image: url(./images/ink_lv2.gif);
+     -webkit-mask-image: url(https://64.media.tumblr.com/58b68826525ea748c2553f4f2eda178c/tumblr_mw9sgaWYAg1s5jjtzo1_500.gif);
+    mask-size: cover;
+    mask-position: center;
+}
